@@ -8,11 +8,12 @@ Stand der Beschreibung: 22.12.2026
 
 | Pfad | Inhalt | Stand |
 |---|---|---|
+| `tia/archiv/MontageZelle.zap21` | **Aktuelles TIA-Projekt** (SPS und HMI) | 22.12.2026 |
 | `tia/archiv/Cobot_Montagezelle.zap21` | TIA-Archiv, älterer Stand | 28.10.2026 |
 | `tia/archiv/HMI.zap21` | TIA-Archiv, älterer Stand mit HMI | 28.10.2026 |
 | `doosan/greifen_schrauben_3011.py` | Roboterprogramm Greifen + Schrauben, V8.2 | 21.12.2026 |
 
-> **Hinweis:** Die Programmstruktur unten beschreibt das aktuelle Projekt `MontageZelle`. Es ist noch nicht als Archiv im Repo.
+> **Hinweis:** Die Programmstruktur unten beschreibt `MontageZelle.zap21`. Dieser Stand ist fehlerfrei übersetzt, aber noch nicht an der Anlage getestet.
 
 Die Bilderkennung auf dem Jetson liegt in einem eigenen Repo: `Cobot_ComputerVision`.
 
@@ -107,7 +108,7 @@ git lfs install
 git clone https://github.com/bbaaqqaarrii/TIA.git
 ```
 
-Danach in TIA Portal: **Projekt → Dearchivieren** und die `.zap21`-Datei auswählen.
+Danach in TIA Portal: **Projekt → Dearchivieren** und `tia/archiv/MontageZelle.zap21` auswählen.
 
 ## Änderungen
 
@@ -121,6 +122,5 @@ Danach in TIA Portal: **Projekt → Dearchivieren** und die `.zap21`-Datei ausw�
 ## Offen
 
 - [ ] Umgebauten Stand vom 22.12. in die SPS laden und an der Anlage testen
-- [ ] Aktuelles Projekt `MontageZelle` archivieren und hier ablegen
 - [ ] Zähler zeigt vermutlich 1 zu viel: Ursache klären
 - [ ] DB-Namen vereinheitlichen
